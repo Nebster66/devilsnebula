@@ -1,0 +1,45 @@
+/* =======================================
+   Base Styles & Variables
+======================================= */
+:root {
+	--clr-highlight: #553986;
+	--clr-mid: #2a1c43;
+	--clr-bg: #1a1a1a;
+	--clr-text-light: #ffffff;
+	--clr-text-muted: #cccccc;
+
+	--radius: 10px;
+	--radius-lg: 16px;
+	--shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+	--shadow-lg: 0 0 20px rgba(0, 0, 0, 0.4);
+	--transition: all 0.3s ease;
+	--max-width: 1200px;
+}
+
+html, body {
+	width: 100%;
+	overflow-x: hidden;
+	margin: 0;
+	padding: 0;
+	scroll-behavior: smooth;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	color: var(--clr-text-light);
+	background: radial-gradient(circle at center, #202020 0%, var(--clr-bg) 100%);
+	line-height: 1.6;
+}
+
+/* Typography */
+h1, h2, h3 {
+	color: var(--clr-highlight);
+	margin-top: 0;
+}
+
+a {
+	color: var(--clr-mid);
+	text-decoration: none;
+	transition: var(--transition);
+}
+
+a:hover {
+	color: var(--clr-bg);
+}

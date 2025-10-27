@@ -1,0 +1,78 @@
+/* =======================================
+   Buttons, Cards, & Reusable Components
+======================================= */
+
+/* Buttons */
+.btn {
+	display: inline-block;
+	padding: 0.9rem 1.8rem;
+	border-radius: 8px;
+	font-weight: 700;
+	cursor: pointer;
+	text-decoration: none;
+	transition: var(--transition);
+}
+
+.btn.primary {
+	background-color: var(--clr-mid);
+	color: var(--clr-text-light);
+}
+
+.btn.primary:hover {
+	background-color: var(--clr-highlight);
+	color: var(--clr-bg);
+}
+
+.btn.highlight {
+	background-color: var(--clr-highlight);
+	color: var(--clr-bg);
+	box-shadow: 0 0 10px rgba(0, 250, 250, 0.5);
+}
+
+.btn.highlight:hover {
+	background-color: var(--clr-mid);
+	color: var(--clr-text-light);
+}
+
+.btn.small {
+	padding: 0.5rem 1rem;
+	font-size: 0.9rem;
+}
+
+/* Card Base */
+.card {
+	background-color: #222;
+	border: 1px solid var(--clr-mid);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow);
+	padding: 1.5rem;
+	transition: var(--transition);
+}
+
+.card:hover {
+	transform: translateY(-5px);
+	box-shadow: 0 0 15px rgba(0, 250, 250, 0.3);
+}
+
+/* Grids */
+.grid {
+	display: grid;
+	gap: 2rem;
+}
+
+.projects-grid {
+	/* @extend .grid; */
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	margin-top: 2rem;
+}
+
+/* Tags */
+.tag {
+	background-color: var(--clr-mid);
+	color: var(--clr-bg);
+	padding: 0.3rem 0.7rem;
+	border-radius: 5px;
+	font-size: 0.85rem;
+	font-weight: 600;
+	display: inline-block;
+}

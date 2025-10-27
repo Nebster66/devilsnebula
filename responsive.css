@@ -1,0 +1,35 @@
+/* =======================================
+   Responsive Styles
+======================================= */
+
+@media (max-width: 900px) {
+	.hero-content {
+		flex-direction: column;
+		gap: 1.5rem;
+	}
+}
+
+@media (max-width: 768px) {
+	.about-container {
+		flex-direction: column;
+		text-align: center;
+	}
+	.about-image img {
+		width: 200px;
+		height: 200px;
+		margin-bottom: 1.5rem;
+	}
+	.about-highlights {
+		justify-content: center;
+	}
+}
+
+@media (max-width: 600px) {
+	.contact-btn {
+		width: 100%;
+		justify-content: center;
+	}
+	.experience-card {
+		padding: 1.2rem 1.5rem;
+	}
+}
